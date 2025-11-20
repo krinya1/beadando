@@ -1,7 +1,7 @@
 Hallgató: Juhász Kristóf
 
 Feladat leírása:
-Mini Paint alkalmazás Pythonban Tkinterrel. Funkciói: rajzolás egérrel, ecsetméret választás,
+Mini Paint alkalmazás. Funkciók: rajzolás egérrel, ecsetméret választás,
 véletlenszerű ecsetméret, törlés.
 
 Modulok:
