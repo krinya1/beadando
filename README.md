@@ -1,4 +1,4 @@
-Hallgató: Juhász Kristóf
+Hallgató: Juhász Kristóf QPZIYV
 
 Feladat leírása:
 Mini Paint alkalmazás. Funkciók: rajzolás egérrel, ecsetméret választás,
